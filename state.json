@@ -29,5 +29,9 @@
  "keepers": {},
  "months": [],
  "monthKeepers": {},
- "done": []
+ "done": [
+  1
+ ],
+ "day": "2026-12-31",
+ "today": {}
 }
