@@ -1,1 +1,4 @@
 entry,month,side,account,amount_inr,recorded_by,issue
+1,January 2027,Dr,Inventory,82200,hemantlabs,2
+1,January 2027,Dr,Input GST,4110,hemantlabs,2
+1,January 2027,Cr,Accounts payable,86310,hemantlabs,2

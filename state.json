@@ -1,13 +1,13 @@
 {
- "next": 1,
+ "next": 2,
  "balances": {
   "Bank": 400000,
   "Accounts receivable": 0,
-  "Inventory": 120000,
-  "Input GST": 0,
+  "Inventory": 202200,
+  "Input GST": 4110,
   "Equipment": 180000,
   "Accumulated depreciation": 0,
-  "Accounts payable": 0,
+  "Accounts payable": -86310,
   "Customer advances": 0,
   "GST payable": 0,
   "Loan": -200000,
@@ -25,13 +25,28 @@
  },
  "sales": 0,
  "profit": 0,
- "recent": [],
- "keepers": {},
+ "recent": [
+  {
+   "n": 1,
+   "title": "Tea arrives from the estate",
+   "login": "hemantlabs",
+   "issue": 2,
+   "amount": 86310
+  }
+ ],
+ "keepers": {
+  "hemantlabs": 1
+ },
  "months": [],
- "monthKeepers": {},
+ "monthKeepers": {
+  "hemantlabs": 1
+ },
  "done": [
-  1
+  1,
+  2
  ],
  "day": "2026-12-31",
- "today": {}
+ "today": {
+  "hemantlabs": 1
+ }
 }

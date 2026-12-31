@@ -2,15 +2,15 @@
 
 **A tea company whose books are kept by strangers.** Something happens in the business. You record it with a journal entry. If the entry is right, the accounts change for everyone and your name goes in the ledger.
 
-[![The company today. Entry 1 is waiting for a bookkeeper.](./books.svg)](https://github.com/hemantlabs/KeepTheBooks/issues/new?title=Entry%201&body=%3E%20Replace%20the%20zeros%2C%20fix%20the%20accounts%2C%20add%20or%20delete%20lines%2C%20then%20press%20Create.%0A%3E%20Debits%20must%20equal%20credits.%0A%0ADr%20Bank%200%0ACr%20Sales%200)
+[![The company today. Entry 2 is waiting for a bookkeeper.](./books.svg)](https://github.com/hemantlabs/KeepTheBooks/issues/new?title=Entry%202&body=%3E%20Replace%20the%20zeros%2C%20fix%20the%20accounts%2C%20add%20or%20delete%20lines%2C%20then%20press%20Create.%0A%3E%20Debits%20must%20equal%20credits.%0A%0ADr%20Bank%200%0ACr%20Sales%200)
 
-## Entry 1 needs you
+## Entry 2 needs you
 
-> **Tea arrives from the estate.** Darjeeling worth ₹82,200 arrives, plus 5% GST of ₹4,110. The estate gives 30 days to pay.
+> **A good week at the counter.** The shop sells tea for ₹88,100 plus 5% GST of ₹4,405. Every customer pays at once, straight into the bank. Stock cost is recorded at month end.
 >
 > *This entry needs 3 lines.*
 
-### [Write the journal entry →](https://github.com/hemantlabs/KeepTheBooks/issues/new?title=Entry%201&body=%3E%20Replace%20the%20zeros%2C%20fix%20the%20accounts%2C%20add%20or%20delete%20lines%2C%20then%20press%20Create.%0A%3E%20Debits%20must%20equal%20credits.%0A%0ADr%20Bank%200%0ACr%20Sales%200)
+### [Write the journal entry →](https://github.com/hemantlabs/KeepTheBooks/issues/new?title=Entry%202&body=%3E%20Replace%20the%20zeros%2C%20fix%20the%20accounts%2C%20add%20or%20delete%20lines%2C%20then%20press%20Create.%0A%3E%20Debits%20must%20equal%20credits.%0A%0ADr%20Bank%200%0ACr%20Sales%200)
 
 A GitHub issue opens with two sample lines. Change them, press **Create**, and a reply usually arrives within a minute. A wrong entry gets a hint and costs nothing.
 
@@ -37,7 +37,9 @@ Debit what the company receives or spends. Credit where it came from.
 
 ## The ledger
 
-*Nothing yet. The first line in the ledger could be yours.*
+| Entry | What happened | Amount | Recorded by |
+| ---: | --- | ---: | --- |
+| [1](https://github.com/hemantlabs/KeepTheBooks/issues/2) | Tea arrives from the estate | ₹86,310 | [hemantlabs](https://github.com/hemantlabs) |
 
 Every entry since the start is in [journal.csv](./journal.csv).
 
@@ -46,15 +48,17 @@ Every entry since the start is in [journal.csv](./journal.csv).
 | Account | Debit | Credit |
 | --- | ---: | ---: |
 | Bank | ₹4,00,000 |  |
-| Inventory | ₹1,20,000 |  |
+| Inventory | ₹2,02,200 |  |
+| Input GST | ₹4,110 |  |
 | Equipment | ₹1,80,000 |  |
+| Accounts payable |  | ₹86,310 |
 | Loan |  | ₹2,00,000 |
 | Capital |  | ₹5,00,000 |
-| **Total** | **₹7,00,000** | **₹7,00,000** |
+| **Total** | **₹7,86,310** | **₹7,86,310** |
 
 ## Bookkeepers
 
-*The company is hiring.*
+[hemantlabs](https://github.com/hemantlabs) · 1 entry
 
 ## Months closed
 
