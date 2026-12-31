@@ -1,0 +1,34 @@
+name: Keep the books
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+# Every run answers all open entries, so it is safe when GitHub drops a queued run.
+concurrency:
+  group: books
+  cancel-in-progress: false
+jobs:
+  post:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'Entry ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPLIES: ${{ github.workspace }}/../replies.json
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - run: node play.cjs decide
+      - name: Commit the books
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state.json journal.csv books.svg README.md
+          git diff --cached --quiet || { git commit -qm 'Update the books'; git push -q; }
+      - run: node play.cjs reply

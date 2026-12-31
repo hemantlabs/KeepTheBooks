@@ -1,0 +1,33 @@
+{
+ "next": 1,
+ "balances": {
+  "Bank": 400000,
+  "Accounts receivable": 0,
+  "Inventory": 120000,
+  "Input GST": 0,
+  "Equipment": 180000,
+  "Accumulated depreciation": 0,
+  "Accounts payable": 0,
+  "Customer advances": 0,
+  "GST payable": 0,
+  "Loan": -200000,
+  "Capital": -500000,
+  "Sales": 0,
+  "Cost of goods sold": 0,
+  "Rent": 0,
+  "Salaries": 0,
+  "Marketing": 0,
+  "Freight": 0,
+  "Interest": 0,
+  "Bank charges": 0,
+  "Bad debts": 0,
+  "Depreciation": 0
+ },
+ "sales": 0,
+ "profit": 0,
+ "recent": [],
+ "keepers": {},
+ "months": [],
+ "monthKeepers": {},
+ "done": []
+}
