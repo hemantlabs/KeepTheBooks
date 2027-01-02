@@ -1,7 +1,7 @@
 // Turns the state into the README and the dashboard picture.
 const {ACCOUNTS, STEPS, inr, voucher, when} = require('./books.cjs');
 const REPO = 'hemantlabs/KeepTheBooks';
-const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const user = l => /^[A-Za-z0-9-]{1,39}$/.test(l) ? `[${l}](https://github.com/${l})` : 'a bookkeeper';
 
 function entryLink(v) {
